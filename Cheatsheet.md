@@ -2,11 +2,13 @@ Egy kis cheatsheet a markdown formázáshoz:
 
 ```
 sima sortörés: a sor végére egy \ jel (magyar Mac billentyűzeten "alt+ü"), vagy 2 space a sor végére.
+
 *félkövér*
 _dőlt_
 # Címsor1
 ## Címsor2
 ### Címsor3
+
 ---           - ez csinál egy elválasztó vonalat teljes szélességben (elé és utána kell egy üres sor)
 
 - listaelem1
