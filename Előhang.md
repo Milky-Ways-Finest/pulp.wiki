@@ -5,7 +5,7 @@
 _ugyanekkor_
 
 Dr. Brenner József pszichiáter a következőket jegyezte fel a N345/3/?? számú beteg aktájába:  
-A nőbeteg sokat panaszkodik egy "rosszindulatú, gonosz Lény" üldöztetéséről, befolyásolásáról. Élénken ecseteli szenvedéseit, az üldöztetés módjait. Az alábbiakban részletek a beteg naplójából és beszámolóiból:  
+A nőbeteg sokat panaszkodik egy "rosszindulatú, gonosz Lény" üldöztetéséről, befolyásolásáról. Élénken ecseteli szenvedéseit, az üldöztetés módjait. Az alábbiakban részletek következnek a beteg naplójából és beszámolóiból:  
 Január 2. "Álmomban állandó beszélgetésben állok a Lénnyel. Elmondja, hogy ő volt az első élőlény."  
 Január 3. "Holttestemet úgy fogja kiigazítani, mintha szív- vagy agyszélhűdés ölt volna meg."   
 Január. 5. A Lény az éjjel azt mondta neki, hogy az egyik orvos a láthatatlan sugarak fényképezésével foglalkozik. Azért könyörög, hogy szervezzük meg a Lény megfigyelését: az egész Földön minél számosabb helyen megfigyelő apparátusokat kell felállítani. Egy készülék elől tudniillik ő könnyen elbújhat, de ha nem tud elbújni, akkor nem fogja merni többé folytatni a gyilkolást.
@@ -16,11 +16,11 @@ Frölich Manó, dadaista művész spiccesen tántorgott hazafele a Kairó Kávé
 
 _ugyanekkor_
 
-A Vásott Macskában Báró Lucsánszky Andor kártyán elvesztette a családi birtoka utolsó holdjait is.
+A Vásott Macskában Báró Lucsánszky Andor kártyán elvesztette a családi birtok utolsó holdjait is.
 
 _ugyanekkor_
 
-Szibériában, a Nazino-sziget egyik falujában Szergej Ivanovics felszögelte az utolsó deszkát is az ablakra. Minden ablakot és az egyetlen ajtót vastag fenyődeszkák fedtek. Elkezdődött a néma várkozás a feleségével és 4 gyerekével.
+Szibériában, a Nazino-sziget egyik falujában Szergej Ivanovics felszögelte az utolsó deszkát is az ablakra. Minden ablakot és az egyetlen ajtót vastag fenyődeszkák fedtek. Elkezdődött a várakozás: felesége és négy gyereke némán remegett a sarokban.
 
 ![](https://github.com/Milky-Ways-Finest/pulp/blob/main/pics/okk_elm1.jpeg)
 
