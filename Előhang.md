@@ -6,9 +6,9 @@ Január 2. "Álmomban állandó beszélgetésben állok a Lénnyel. Elmondja, ho
 Január 3. "Holttestemet úgy fogja kiigazítani, mintha szív- vagy agyszélhűdés ölt volna meg."
 Január. 5. A Lény az éjjel azt mondta neki, hogy az egyik orvos a láthatatlan sugarak fényképezésével foglalkozik. Azért könyörög, hogy szervezzük meg a Lény megfigyelését: az egész Földön minél számosabb helyen megfigyelő apparátusokat kell felállítani. Egy készülék elől tudniillik ő könnyen elbújhat, de ha nem tud elbújni, akkor nem fogja merni többé folytatni a gyilkolást.
 
-Okkult elmekórtan előadás
+Madame Blavatszkij, ...Okkult elmekórtan előadás
 
-Dadaista művész éjjel
+Frölich Manó, dadaista művész
 
 Szibéria
 
