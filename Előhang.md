@@ -1,6 +1,6 @@
 1928 egy őszi estéjén...
 
-  Madame Blavatszkij, orosz grófnő, látó és médium izgatottan készülődik az okkult elmekórtan témájában tartandó előadására a Királyi Metafizikai és Antropozófiai Társaság szokásos péntek esti találkozóján. Madame Blavatszkij valójában nem volt sem orosz, sem grófnő: Horváth Lujza néven látta meg a napvilágot, Csepelen. Ez azonban cseppet sem változtatott a szellemvilággal való intim kapcsolatán.
+  Madame Blavatszkij, orosz grófnő, látó és médium izgatottan készülődik az okkult elmekórtan témájában tartandó előadására a Metafizikai és Antropozófiai Társaság szokásos péntek esti találkozóján. Madame Blavatszkij valójában nem volt sem orosz, sem grófnő: Horváth Lujza néven látta meg a napvilágot, Csepelen. Ez azonban cseppet sem változtatott a szellemvilággal való intim kapcsolatán.
 
 _ugyanekkor_
 
