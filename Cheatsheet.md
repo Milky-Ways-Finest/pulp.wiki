@@ -1,6 +1,7 @@
 Egy kis cheatsheet a markdown formázáshoz:
 
 ```
+sima sortörés: a sor végére egy \ jel (magyar Mac billentyűzeten "alt+ü"), vagy 2 space a sor végére.
 *félkövér*
 _dőlt_
 # Címsor1
