@@ -1,3 +1,3 @@
-# Pulp Chutulhu
+# Pulp Chutulhu Budapesten
 
-Ez itten a nyitóoldal 🙂 
+- [Előhang](./El%C5%91hang)
