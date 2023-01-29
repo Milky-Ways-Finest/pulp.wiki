@@ -13,6 +13,7 @@ _dőlt_
 - listaelem3
 
 [Link egy másik, "szomszédos" wiki oldalra](./Fejezet2.md)
+[Link bármilyen URL-re](https://telex.hu)
 
 Kép beszúrása (feltöltés után):
 ![](https://github.com/Milky-Ways-Finest/pulp/blob/main/pics/01.big.monster.jpg)
