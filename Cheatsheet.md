@@ -1,0 +1,19 @@
+Egy kis cheatsheet a markdown formázáshoz:
+
+```
+*félkövér*
+_dőlt_
+# Címsor1
+## Címsor2
+### Címsor3
+---           - ez csinál egy elválasztó vonalat teljes szélességben (elé és utána kell egy üres sor)
+
+- listaelem1
+- listaelem2
+- listaelem3
+
+[Link egy másik, "szomszédos" wiki oldalra](./Fejezet2.md)
+
+Kép beszúrása (feltöltés után):
+![](https://github.com/Milky-Ways-Finest/pulp/blob/main/pics/01.big.monster.jpg)
+```
