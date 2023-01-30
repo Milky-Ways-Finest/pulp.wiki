@@ -7,6 +7,6 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 - [Jazz és kokain a huszas években](https://primate.hu/2017/12/18/jazz-es-kokain-budapesten-a-huszas-evekben/) (hangulati cikk)
 
 
----
+## Hangulati alapozók a kalandhoz
 
 - [Előhang](./El%C5%91hang)
