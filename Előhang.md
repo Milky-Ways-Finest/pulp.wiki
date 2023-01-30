@@ -22,7 +22,7 @@ _ugyanekkor_
 
 Szibériában, a Nazino-sziget egyik falujában Szergej Ivanovics felszögelte az utolsó deszkát is az ablakra. Minden ablakot és az egyetlen ajtót vastag fenyődeszkák fedtek. Elkezdődött a várakozás: felesége és négy gyereke némán remegett a sarokban.
 
-![](https://github.com/Milky-Ways-Finest/pulp/blob/main/pics/okk_elm1.jpeg)
+![](https://github.com/Milky-Ways-Finest/pulp/blob/main/pics/okk_elm1_1024.jpeg)
 
 
 
