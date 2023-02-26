@@ -1,4 +1,4 @@
-([karaterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Edelstein.Benjamin.pdf))
+→ [karakterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Edelstein.Benjamin.pdf)
 
 ## Lakás
 
