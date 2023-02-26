@@ -13,8 +13,8 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 
 ## Karakterek
 
-- [Edelstein Benjámin](./JK:-Edelstein-Benj%C3%A1min)
-- [Gipsz Jakab](./JK:-Gipsz-Jakab)
-- [Körtvélyessy Kálmán](./JK:-K%C3%B6rtv%C3%A9lyessy-K%C3%A1lm%C3%A1n)
-- [Kürtös Aurél](./JK:-K%C3%BCrt%C3%B6s-Aur%C3%A9l)
-- [Szentirmay Gyula](./JK:-Szentirmay-Gyula)
+- [Edelstein Benjámin](./JK:-Edelstein-Benj%C3%A1min) ([karaterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Kurtos.Aurel.pdf))
+- [Gipsz Jakab](./JK:-Gipsz-Jakab) ([karaterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Gipsz.Jakab.pdf))
+- [Körtvélyessy Kálmán](./JK:-K%C3%B6rtv%C3%A9lyessy-K%C3%A1lm%C3%A1n) ([karaterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Kortvelyessy.Kalman.pdf))
+- [Kürtös Aurél](./JK:-K%C3%BCrt%C3%B6s-Aur%C3%A9l) ([karakterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Kurtos.Aurel.pdf))
+- [Szentirmay Gyula](./JK:-Szentirmay-Gyula) ([karakterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Szentirmay.Gyula.pdf))
