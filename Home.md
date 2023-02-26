@@ -13,4 +13,8 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 
 ## Karakterek
 
-- [Kürtös Aurél](./JK-Kürtös-Aurél)
+- [Edelstein Benjámin](x)
+- [Gipsz Jakab](x)
+- [Körtvélyessy Kálmán](x)
+- [Kürtös Aurél](./JK:-K%C3%BCrt%C3%B6s-Aur%C3%A9l)
+- [Szentirmay Gyula](x)
