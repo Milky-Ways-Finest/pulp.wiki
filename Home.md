@@ -4,7 +4,7 @@
 Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu ponyva verziója) több rosszfiúval, több kaland elemmel.
 
 - [Pulp Chutulhu szabályrendszer](https://github.com/Milky-Ways-Finest/pulp/blob/main/pdf/Chaosium_Pulp.Cthulhu.2016.pdf) (PDF)
-- [Chutulhu 7th Edition PDF](https://github.com/Milky-Ways-Finest/pulp/blob/main/pdf/Call.of.Cthulhu.7th.Edition.Quick.pdf) • [szabályrendszer oktatóvideó](https://www.youtube.com/watch?v=wouSEjZHj9U)
+- [Chutulhu 7th Edition](https://github.com/Milky-Ways-Finest/pulp/blob/main/pdf/Call.of.Cthulhu.7th.Edition.Quick.pdf) (PDF) • [szabályrendszer oktatóvideó](https://www.youtube.com/watch?v=wouSEjZHj9U)
 - [Jazz és kokain a huszas években](https://primate.hu/2017/12/18/jazz-es-kokain-budapesten-a-huszas-evekben/) (hangulati cikk)
 
 
