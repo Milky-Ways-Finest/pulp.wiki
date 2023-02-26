@@ -1,4 +1,4 @@
-[karakterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Gipsz.Jakab.pdf)
+→ [karakterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Gipsz.Jakab.pdf)
 
 ## Lakás
 
