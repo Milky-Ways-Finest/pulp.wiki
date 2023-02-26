@@ -1,6 +1,9 @@
 → [karakterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Szentirmay.Gyula.pdf)
 
-## Lakás
+## Külső, életkor
+xx
+
+## Lakhely, életkörülmények
 
 xx
 
