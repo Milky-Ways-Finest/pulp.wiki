@@ -1,3 +1,5 @@
+→ [karakterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Kurtos.Aurel.pdf)
+
 ## Lakás
 
 Valahol a Nagykörúttól kifelé egy bérkaszárnyában egy saját lakás és egy hozzá tartozó (esetleg vele összekötött) garázs a földszinten. Bejárónő heti 3-4szer jár, takarít, mos, főz előre pár napra, munka közben sokszor kifőzdékben eszik. A minden lében kanál házmesternőnek részeg francia legénybúcsúzókkal magyarázza, hogy sokszor miazmával fedve, éjnek idején jár haza, de kezd gyanút fogni. A nyomozási anyagait a garázsában tartva, biztonságosan elrejtve. Van telefonja a lakásán.
