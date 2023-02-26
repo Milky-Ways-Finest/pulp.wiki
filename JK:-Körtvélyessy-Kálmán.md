@@ -17,6 +17,9 @@ xx
 
 ## Intro
 
+Ötletek:
+- repülőgépével kokót csempész néha Bécsből
+
 Magas, nagydarab, erős, de elkényeztetett, nemesi úrigyerek, akinek az apjának birtokai vannak vidéken.
 Feljött Pestre "egyetemre", de oda alig jár be, inkább kávéházba, este lokálokba jár. Budapestet a játszóterének tekinti.
 Szeret párbajozni, meg a revolverével lövöldözni (ez csak célbalövést jelent).
@@ -25,3 +28,5 @@ Egyetlen pozitívuma, hogy nem szerencsjátékozik. Jó a nyelvérzéke, beszél
 Egyszer már bekerült az újságokba is egy botrányos est után.
 
 Továbbá egy alkalommal kommunista aktivisták próbálták beszervezni, de nem sikerült (le se esett neki, hogy miről van szó).
+
+Pilóta.
