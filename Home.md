@@ -18,3 +18,6 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 - [Körtvélyessy Kálmán](./JK:-K%C3%B6rtv%C3%A9lyessy-K%C3%A1lm%C3%A1n)
 - [Kürtös Aurél](./JK:-K%C3%BCrt%C3%B6s-Aur%C3%A9l)
 - [Szentirmay Gyula](./JK:-Szentirmay-Gyula)
+
+## NJK
+- [Francesco Rossi](./NJK:-Francesco-Rossi)
