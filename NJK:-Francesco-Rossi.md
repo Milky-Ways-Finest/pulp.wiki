@@ -6,3 +6,5 @@ Mindenesetre egy légi csatában egyszer leszedték az osztrákok, amikor France
 Hötzendorf egy szervezetet hozott létre a titkosszolgálaton belül, akik a hasonló dolgokkal foglalkoztak. Ezt vezette egy bizonyos _Rémy Jenő professzor_. Francesco így ismerkedett meg Rémy lányával, Erzsébettel ("az én Elizabettám"). Egymásba szerettek, és a háború után Francesco Magyarországon maradt, mint menekült. Több  százezer menekült érkezett az országba, ami alatt összeroskadt a közigazgatás, így Francesco simán beférkőzött egy-két közigazgatási homályzóna alatt és joghézag között.
 
 "Elizabetta" pár évvel később elhagyta őt. Francesco szerint valami gazdag magyar ficsúr miatt, de azért árnyalja a képet, hogy Francesco nem volt épp a legjobb partner. Szar melói vannak, egyik napról a másikra él. Aztán könnyen lehet hogy már rég beszervezte a Valhalla Páholy vagy a Symbolikus Nagypáholy vagy akármi 😄
+
+![](https://github.com/Milky-Ways-Finest/pulp/blob/main/pics/avatar.Francesco.Rossi.jpg)
