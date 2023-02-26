@@ -15,7 +15,7 @@ Családja (szülők, testvérek esetleg) Csehszlovákiában ragadtak.
 Pesten:
 - Szeretője, Wallenstein Gizi mozitulajdonos és háborús özvegy.
 - Volt katonatársa az Elmekórtani Intézet katatónia-osztályán, jókat hallgatnak együtt
-- Szerelő (esetleg maga Edelstein Benjámin)
+- Szerelő (esetleg maga [Edelstein Benjámin](./JK:-Edelstein-Benj%C3%A1min))
 - Egy-két alvilági figura, akiknek hirtelen kell néha fuvar, és jó pénzt fizetnek.
 - Gazdagabb emberek titkárai, komornyikjai, akikkel együtt cigarettáznak a színház előtt az urakra és hölgyekre várva.
 
