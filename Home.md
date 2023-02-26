@@ -11,7 +11,7 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 
 - [Előhang](./El%C5%91hang)
 
-## Karakterek
+## Játékos karakterek
 
 - [Edelstein Benjámin](./JK:-Edelstein-Benj%C3%A1min)
 - [Gipsz Jakab](./JK:-Gipsz-Jakab)
@@ -19,5 +19,5 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 - [Kürtös Aurél](./JK:-K%C3%BCrt%C3%B6s-Aur%C3%A9l)
 - [Szentirmay Gyula](./JK:-Szentirmay-Gyula)
 
-## NJK
+## Nem játékos karakterek
 - [Francesco Rossi](./NJK:-Francesco-Rossi)
