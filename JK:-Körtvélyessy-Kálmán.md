@@ -14,7 +14,7 @@ xx
 
 ## Intro
 
-magas, nagydarab, erős, de elkényeztetett, nemesi úrigyerek, akinek az apjának birtokai vannak vidéken.
+Magas, nagydarab, erős, de elkényeztetett, nemesi úrigyerek, akinek az apjának birtokai vannak vidéken.
 Feljött Pestre "egyetemre", de oda alig jár be, inkább kávéházba, este lokálokba jár. Budapestet a játszóterének tekinti.
 Szeret párbajozni, meg a revolverével lövöldözni (ez csak célbalövést jelent).
 
