@@ -1,3 +1,23 @@
+## Külső, életkor
+
+xx
+
+Sztereotip olasz feje van, képet lásd lenn.
+
+## Lakhely, életkörülmények
+
+xx
+
+## Ingóságok
+
+xx
+
+## Ismerősök, ismeretségek
+
+xx
+
+## Intro
+
 Veterán világháborús pilóta Olaszországból, aki ma már Magyarországon él, és töri a nyelvet, de azért egész jól tud magyarul. Természetesen totál sztereotip olasz feje van, 🤌 így mutogat beszéd közben, és látványosan gesztikulál és harsányan hangsúlyoz.
 A világháborúban Olaszország hadban állt az Osztrák-Magyar monarchiával. Pilótaként sok légi csatában részt vett, és több alkalommal is jelentést tett furcsa légi jelenségekről, járművekről. Tulajdonképpen ufókat látott a bajtársaival, de abban a korban az emberek még irtó keveset tudtak a légköri jelenségekről, szarok voltak a technológiák is, így kábé minden szélvédőre ragadt légyszart és kicsit csúnyább felhőt ufónak néztek.
 
