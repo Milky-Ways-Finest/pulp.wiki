@@ -10,3 +10,7 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 ## Hangulati alapozók a kalandhoz
 
 - [Előhang](./El%C5%91hang)
+
+## Karakterek
+
+- [Kürtös Aurél](./JK-Kürtös-Aurél)
