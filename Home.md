@@ -14,6 +14,8 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 
 ## Játékos karakterek
 
+https://www.dholeshouse.org/CharacterLibrary/CoC7edInvestigators
+
 - [Edelstein Benjámin](./JK:-Edelstein-Benj%C3%A1min)
 - [Gipsz Jakab](./JK:-Gipsz-Jakab)
 - [Körtvélyessy Kálmán](./JK:-K%C3%B6rtv%C3%A9lyessy-K%C3%A1lm%C3%A1n)
