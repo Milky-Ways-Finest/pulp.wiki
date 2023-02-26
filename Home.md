@@ -14,7 +14,7 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 
 ## Játékos karakterek
 
-https://www.dholeshouse.org/CharacterLibrary/CoC7edInvestigators
+Generátor és PC library: [The Dhole's House](https://www.dholeshouse.org/CharacterLibrary/CoC7edInvestigators)
 
 - [Edelstein Benjámin](./JK:-Edelstein-Benj%C3%A1min)
 - [Gipsz Jakab](./JK:-Gipsz-Jakab)
