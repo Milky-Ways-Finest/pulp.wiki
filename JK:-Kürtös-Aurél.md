@@ -1,7 +1,8 @@
 → [karakterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Kurtos.Aurel.pdf)
 
 ## Külső, életkor
-🔴
+
+Visszafogott, professzionális megjelenésű, átlagos testalkatú férfi valahol a negyvenes éveiben. Arcán és testén több sebhely, a korabeli szemnek egyértelmű, hogy háborús veterán. Munkán kívül szinte állandóan dohányzik, de soha nem a gondosan ápolt autójában, hogy annak ne legyen dohányszaga. Ha valaki jobban odafigyel rá, észreveszi, hogy minden tükröződő felületben megnézi magát, a férfiak ezt furcsának tartják, a nők hiúságnak tudják be.
 
 ## Lakhely, életkörülmények
 
