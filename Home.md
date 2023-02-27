@@ -9,7 +9,7 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 - [Anyagi helyzet I](https://github.com/Milky-Ways-Finest/pulp/blob/main/pdf/anyagi_helyzet.pdf) • [Anyagi helyzet II](https://github.com/Milky-Ways-Finest/pulp/blob/main/pdf/anyagi_helyzet.pdf)
 
 
-## Anyagok kalandhoz
+## Anyagok a kalandhoz
 
 - [Előhang](./El%C5%91hang)
 - [Trivia](./Trivia)
