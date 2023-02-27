@@ -9,9 +9,10 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 - [Anyagi helyzet I](https://github.com/Milky-Ways-Finest/pulp/blob/main/pdf/anyagi_helyzet.pdf) • [Anyagi helyzet II](https://github.com/Milky-Ways-Finest/pulp/blob/main/pdf/anyagi_helyzet.pdf)
 
 
-## Hangulati alapozók a kalandhoz
+## Anyagok kalandhoz
 
 - [Előhang](./El%C5%91hang)
+- [Trivia](./Trivia)
 
 ## Játékos karakterek
 
