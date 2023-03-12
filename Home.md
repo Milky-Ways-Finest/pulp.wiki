@@ -8,6 +8,7 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
   - [szabályrendszer oktatóvideó](https://www.youtube.com/watch?v=wouSEjZHj9U)
   - [harcrendszer gyorstalpaló videó](https://www.youtube.com/watch?v=8ALtAXJ5WJU)
   - [Anyagi helyzet I](https://github.com/Milky-Ways-Finest/pulp/blob/main/pdf/anyagi_helyzet.pdf) • [Anyagi helyzet II](https://github.com/Milky-Ways-Finest/pulp/blob/main/pdf/anyagi_helyzet.pdf)
+- [Segédlet példák wiki formázáshoz](./Cheatsheet)
 
 ## Anyagok a kalandhoz
 
