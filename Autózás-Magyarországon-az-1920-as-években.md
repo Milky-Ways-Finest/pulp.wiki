@@ -1,0 +1,21 @@
+- 11 000 autó van az országban, ennek kb 60%-a Budapesten (6600)
+- ezek nagy része viszonylag új, évente 2000 autót adnak el a húszas évek közepétől
+- motorkerékpár kb ugyanannyi vagy kicsit több van, mint autó, és elterjedtek a háromkerekű motoros teherszállító/postásjárművek és az oldalkocsis motorok is
+- jobbkormányos, baloldali közlekedés van!
+- az európai (Citroen, DKW, Mercedes, Steyr, BMW) és angol (Austin) mellett amerikai márkáknak is vannak márkaképviseletei itthon (Ford, Chrysler, General Motors), vidéki nagyvárosokban is!
+- magyar márkák: MARTA (Magyar Autó Rt, Arad, vagy ilyesmi rövidítése), a háború után már Románia, itt gyártották a régebbi taxikat és a budapesti (részben emeletes) buszokat, ezek kb úgy néznek ki, mint egy teherautó, aminek a felépítményén van az utastér; MÁG Rt, Mátyásföldön, Magyar Általános Gépgyár, régebbi modelljük a Phönix, ezt még külföldi kitből építették, saját fejlesztéseik a húszas évek közepén-végén megjelenő Mágomobil (ebből készül a Mágotaxi) és Mágosix (hathengeres, erős, modern, drága autó), ez az egyetlen valóban sorozatban gyártó magyar autógyár; Csonka Jánosnak is van egy-két kisszériás kisebb autója, illetve a Posta számára gyártanak három- és négykerekű teherszállíto motortricikliket és kvadricikliket
+- az autók maguk még a klasszikus kocsialapokra épülnek: fa- vagy fémküllős kerekek, laprugózás, a legtöbb márkánál még elkülönül az alváz és a felépítmény gyártása, az alvázat (motorral, kerekekkel, kormányzással, műszerekkel) készíti maga az autógyár, a felépítményt pedig külön cég (coachbuilder) építi rá
+- a felépítmény fa keretre illesztett fémlemezekből, vagy ritkábban fémcsövekre feszített, színes és felületkezelt műbőrből (francia Weymann technológia, ez könnyebb és kevésbé zajos, cserébe nem túl tartós és sokat kell karbantartani) áll, mindkettőt készítik itthon is
+- szinte minden autónak hosszú orra van orrmotorral, és magas felépítménye külön lépcsővel, valamint a kerekek/sárhányók a fő testtől elkülönülnek, aerodinamikáról még szó sincs egy pár évig
+- a húszas években már alapfelszereltség az elektromos világítás és indítás, de még minden autóhoz van kurbli, ha lemerülne az aksi, illetve a régebbi autók csak kurblisak
+- a klasszikus, nagyobb autók (kb mint egy mai SUV, csak magasabb) mellett kezdenek megjelenni a törpeautók (BMW Dixi, Hanomag 2/10, ezeket Smart méretűnek képzelem)
+- két taxicég létezik, a Szürketaxi és a Kéktaxi, főleg MÁG Magotaxi autóik vannak
+- egy 1901-es törvény szerint városban autóval maximum a lovaskocsik/villamosok sebességével szabad haladni (10-15 km/h), ez nem tudom, hogy '28-ban érvényes-e még
+- az első közlekedési lámpát (villanyrendőr, egy rendőr fizikailag ott áll, és egy hosszú bottal kapcsolgatja) 1926-ban a Nagykörút és a Rákóczi út kereszteződésénél állították fel, gondolom, hogy néhány darab lehet a belvárosban eddigre
+- az autók 10-80 lóerősek, a hétköznapi autók végsebessége 70-80 km/h, a versenyautóké 110-130 km/h
+- az úthálózatnak csak kb 6%-a rendes aszfaltozott út, a többi kb fele-fele arányban makadám (ez valami döngölt sóder, ha jól értem)- és kavicsút, illetve a modernizáció jegyében kezdik kiépíteni a macskaköves utakat. Ezek még inkább a lovas kocsik igényeinek felelnek meg, autóval gyorsan hajtani rajtuk életveszélyes és brutálisan kényelmetlen.
+- városban nem különül el szintben az út és a járda
+- ezek alapján ahol jár, vidéki utakhoz a vasút szerintem gyorsabb és kényelmesebb opció, mint a buszozás/autózás, de léteznek már távolsági buszok és teherautós teherszállítás is (talán 1000 és 2000 db közötti busz+teherautó lehet az országban)
+- tömegközlekedés Bp-n: villamos, (emeletes) buszok
+- saját közlekedés: séta, bicikli, motorkerékpár, ritkán saját autó
+- teherszállítás: kisebb-nagyobb kézikocsi, teherszállító bicikli vagy tricikli, lovas kocsi, motoros tricikli és kvadricikli (Ganz termék talán, postánál is), teherszállító autó/teherautó
