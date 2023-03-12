@@ -1,24 +1,22 @@
 → [karakterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Kortvelyessy.Kalman.pdf)
 
 ## Külső, életkor
-xx
+
+Magas (195 cm), nagydarab, igen erős kötésű 26 éves nemesember.
 
 ## Lakhely, életkörülmények
 
-xx
+Jelenleg Budapesten él Andrássy úti nagypolgári lakásában, nem messze az Oktogontól.
 
 ## Ingóságok
 
-xx
+Jelentős vagyon, amit vidéki, nemesi családjának köszönhet.
 
 ## Ismerősök, ismeretségek
 
 xx
 
 ## Intro
-
-Ötletek:
-- repülőgépével kokót csempész néha Bécsből
 
 Magas, nagydarab, erős, de elkényeztetett, nemesi úrigyerek, akinek az apjának birtokai vannak vidéken.
 Feljött Pestre "egyetemre", de oda alig jár be, inkább kávéházba, este lokálokba jár. Budapestet a játszóterének tekinti.
@@ -29,4 +27,4 @@ Egyszer már bekerült az újságokba is egy botrányos est után.
 
 Továbbá egy alkalommal kommunista aktivisták próbálták beszervezni, de nem sikerült (le se esett neki, hogy miről van szó).
 
-Pilóta.
+Szenvedélyes pilóta, a Weiss Manfréd Művek újonnan gyártásba kerülő (1928 május) Heinkel HD 22 kétüléses postarepülőgépét már gyártásba kerülés előtt berepülőpilótaként tesztelte, sőt az egyik első darabot meg is vásárolta. A berepülések során és később a saját géppel is kokót csempészett néha Bécsből.
