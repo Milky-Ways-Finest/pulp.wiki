@@ -14,7 +14,13 @@ Jelentős vagyon, amit vidéki, nemesi családjának köszönhet.
 
 ## Ismerősök, ismeretségek
 
-xx
+### Locsánszki "Bőrős" Károly
+
+Bőrműves és cipész a Király utcában, Kálmán alvilági kapcsolata, akinél a kokó egy részét (lásd lenn) le szokta adni. Anyagilag ugyan nem szorul rá, de jó mókának tartja.
+
+### Sommás Mimi
+
+Valódi nevén Kufler Magdolna, táncdalénekes és dizőz. Az Admirál bárban a Stefánia úton szokott fellépni. Kálmánnal rendszeresen "flörtölnek", Bécsben is voltak már együtt repülőgéppel. 
 
 ## Intro
 
