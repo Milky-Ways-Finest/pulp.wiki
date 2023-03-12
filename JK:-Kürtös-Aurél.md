@@ -10,7 +10,7 @@ Valahol a Nagykörúttól kifelé egy bérkaszárnyában egy saját lakás és e
 
 ## Ingóságok
 
-Autó (fekete Mága Grand, háború előtti modell, szép, nagy, fekete, kicsit már elavult, de jó karban van tartva), puska, katonai alapfelszerelés, lopott/másolt/megszerzett katonai térképek, dokumentumok a saját alakulatáról és más titkos dolgokról, 1-2 egyszerűbben beszerezhető okkult könyv.
+Autó (fekete MÁG Phönix, háború előtti modell, szép, nagy, fekete, kicsit már elavult, de jó karban van tartva), puska, katonai alapfelszerelés, lopott/másolt/megszerzett katonai térképek, dokumentumok a saját alakulatáról és más titkos dolgokról, 1-2 egyszerűbben beszerezhető okkult könyv.
 
 ## Ismerősök, ismeretségek
 
