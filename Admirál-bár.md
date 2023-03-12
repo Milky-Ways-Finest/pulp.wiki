@@ -6,3 +6,5 @@ Sátori Lipót, korának elismert és tehetséges illusztrátora, film- és  rek
 műhelyt. Az Admirál bár poszterén Sátori erőteljes színekkel és dinamikus karakterekkel ábrázolta a sokak által csak áhított helyszínt. A  pezsgősüvegen száguldó ifjú arisztokrata a birtokának tekintett fiatal lánnyal, a háttérben varázslóként feltűnő mixer és a lüktető zenéről gondoskodó virtuóz zongorista lebilincselően idézi meg a bár fergeteges hangulatát. Ez a művészi kivitelű, nagyon ritka és jó karban lévő plakát bármelyik nappali, iroda, vagy vendéglátóhely dísze lehet. A jó hangulat már adva van!"  / Csontó Sándor
 
 [Forrás](https://www.facebook.com/bavmukereskedelem/posts/1594621397276923/)
+
+![](https://github.com/Milky-Ways-Finest/pulp/blob/main/pics/admiral.bar.jpg)
