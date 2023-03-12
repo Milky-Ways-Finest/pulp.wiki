@@ -20,7 +20,7 @@ Bőrműves és cipész a Király utcában, Kálmán alvilági kapcsolata, akiné
 
 ### Sommás Mimi
 
-Valódi nevén Kufler Magdolna, táncdalénekes és dizőz. Az Admirál bárban a Stefánia úton szokott fellépni. Kálmánnal rendszeresen "flörtölnek", Bécsben is voltak már együtt repülőgéppel. 
+Valódi nevén Kufler Magdolna, táncdalénekes és dizőz. Az [Admirál bárban](./Admir%C3%A1l-b%C3%A1r), a Stefánia úton szokott fellépni. Kálmánnal rendszeresen "flörtölnek", Bécsben is voltak már együtt repülőgéppel. 
 
 ## Intro
 
