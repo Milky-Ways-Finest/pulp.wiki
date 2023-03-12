@@ -14,6 +14,7 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 - [Előhang](./El%C5%91hang)
 - [Trivia](./Trivia)
 - [Autózás Magyarországon az 1920-as években](./Autózás-Magyarországon-az-1920-as-években)
+- [Admirál bár](./Admir%C3%A1l-b%C3%A1r)
 
 ## Játékos karakterek
 
