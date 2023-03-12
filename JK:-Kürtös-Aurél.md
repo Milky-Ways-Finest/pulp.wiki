@@ -27,7 +27,7 @@ Lövészclubba jár, hogy ne rozsdásodjon be teljesen, amúgy nem társasági e
 
 ## Intro
 
-Aurél érezte, hogy az egész falu őt bámulja, amikor a fekete Mága Granddal végighajtott az utcán, majd megállt ott, ahol vasárnaponta a piac lehetett. Órák óta autózott, már sajgott a heg az oldalán, de szerette vezetni az autót, amit a háború előtt kedvtelésből vett, és ami azóta taxiként a megélhetésévé vált.
+Aurél érezte, hogy az egész falu őt bámulja, amikor a fekete MÁG Phönixszel végighajtott az utcán, majd megállt ott, ahol vasárnaponta a piac lehetett. Órák óta autózott, már sajgott a heg az oldalán, de szerette vezetni az autót, amit a háború előtt kedvtelésből vett, és ami azóta taxiként a megélhetésévé vált.
 
 A visszapillantó tükörben a saját tekintetét elkapva nem tudta megállni, hogy mélyen önmaga szemébe nézzen. A professzor szerint úgynevezett obszessziója volt a tükrökkel, neurózisa, terhelt elméje így kapaszkodott a világ megváltoztathatatlanságába.
 
