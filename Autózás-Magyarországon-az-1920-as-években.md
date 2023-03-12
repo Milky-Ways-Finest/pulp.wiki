@@ -19,3 +19,4 @@
 - tömegközlekedés Bp-n: villamos, (emeletes) buszok
 - saját közlekedés: séta, bicikli, motorkerékpár, ritkán saját autó
 - teherszállítás: kisebb-nagyobb kézikocsi, teherszállító bicikli vagy tricikli, lovas kocsi, motoros tricikli és kvadricikli (Ganz termék talán, postánál is), teherszállító autó/teherautó
+- Benzinkút pár darab van, benzint általában vegyesboltban lehetett venni, több ezer helyen - de azért jól meg kellett gondolni, hogy mennyi benzinnel indul az ember egy hosszabb útra. Az igénytelenebb autók, mint a Ford T-Modell, benzin mellett kerozinnal vagy etanollal is elműködtek.
