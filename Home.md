@@ -13,6 +13,7 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 
 - [Előhang](./El%C5%91hang)
 - [Trivia](./Trivia)
+- [Autózás Magyarországon az 1920-as években](./Autózás-Magyarországon-az-1920-as-években)
 
 ## Játékos karakterek
 
