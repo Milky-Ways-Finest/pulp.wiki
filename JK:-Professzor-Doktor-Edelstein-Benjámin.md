@@ -1,7 +1,7 @@
 → [karakterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Edelstein.Benjamin.pdf)
 
 ## Külső, életkor
-48 év
+48 éves, 170 cm magas, vékony testalkatú. A homloka a fejtetőig ér, a maradék haját az égnek állítja. Jellegzetes kerek szemüveget hord.
 
 ## Lakhely, életkörülmények
 
@@ -18,4 +18,4 @@ A Királyi József Műegyetem professzoraként sokat forog más egyetemi oktató
 
 ## Intro
 
-xx
+Csodabogár, az őrült feltaláló díszpéldánya. A Királyi József Műegyetem professzora, de keveset tanít. Főként a vállalkozásából él, méghozzá igen jól, amelynek neve Edelstein Masinériák és Találmányok Vállalat. Egyedi berendezéseket készít megrendelésre, emellett mindig valamilyen új találmányon dolgozik.
