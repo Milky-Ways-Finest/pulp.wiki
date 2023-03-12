@@ -19,6 +19,4 @@ Szerzetesrendi kapocsolatok
 
 xx
 
-
-jpg).
 ![](https://github.com/Milky-Ways-Finest/pulp/blob/main/pics/Szentirmay.Gyula.jpg)
