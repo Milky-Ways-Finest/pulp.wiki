@@ -1,4 +1,4 @@
-→ [karakterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Edelstein.Benjamin.pdf)
+→ [karakterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Professzor.Doktor.Edelstein.Benjamin.pdf)
 
 ## Külső, életkor
 48 éves, 170 cm magas, vékony testalkatú. A homloka a fejtetőig ér, a maradék haját az égnek állítja. Jellegzetes kerek szemüveget hord.
