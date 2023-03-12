@@ -19,7 +19,7 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 
 Generátor és PC library: [The Dhole's House](https://www.dholeshouse.org/CharacterLibrary/CoC7edInvestigators)
 
-- [Professzor Doktor Edelstein Benjámin](./JK:-Professzor Doktor Edelstein-Benj%C3%A1min)
+- [Professzor Doktor Edelstein Benjámin](./JK:-Professzor-Doktor-Edelstein-Benjámin)
 - [Gipsz Jakab](./JK:-Gipsz-Jakab)
 - [Körtvélyessy Kálmán](./JK:-K%C3%B6rtv%C3%A9lyessy-K%C3%A1lm%C3%A1n)
 - [Kürtös Aurél](./JK:-K%C3%BCrt%C3%B6s-Aur%C3%A9l)
