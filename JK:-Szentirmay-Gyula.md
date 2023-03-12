@@ -1,19 +1,19 @@
 → [karakterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Szentirmay.Gyula.pdf)
 
 ## Külső, életkor
-xx
+32 éves, vékony testalkatú
 
 ## Lakhely, életkörülmények
 
-xx
+Budapesti rendház
 
 ## Ingóságok
 
-xx
+Szűken vett személyes tárgyak
 
 ## Ismerősök, ismeretségek
 
-xx
+Szerzetesrendi kapocsolatok
 
 ## Intro
 
