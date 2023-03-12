@@ -4,6 +4,8 @@
 48 éves, 170 cm magas, vékony testalkatú. A homloka a fejtetőig ér, a maradék haját az égnek állítja. Jellegzetes kerek szemüveget hord.
 
 ![](https://github.com/Milky-Ways-Finest/pulp/blob/main/pics/Professzor.Doktor.Edelstein.Benjamin.3.jpg)
+![](https://github.com/Milky-Ways-Finest/pulp/blob/main/pics/Professzor.Doktor.Edelstein.Benjamin.jpg)
+![](https://github.com/Milky-Ways-Finest/pulp/blob/main/pics/Professzor.Doktor.Edelstein.Benjamin.2.jpg)
 
 ## Lakhely, életkörülmények
 
