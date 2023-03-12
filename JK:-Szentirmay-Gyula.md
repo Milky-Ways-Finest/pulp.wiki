@@ -3,6 +3,8 @@
 ## Külső, életkor
 32 éves, vékony testalkatú
 
+![](https://github.com/Milky-Ways-Finest/pulp/blob/main/pics/Szentirmay.Gyula.jpg)
+
 ## Lakhely, életkörülmények
 
 Budapesti rendház
@@ -18,5 +20,3 @@ Szerzetesrendi kapocsolatok
 ## Intro
 
 xx
-
-![](https://github.com/Milky-Ways-Finest/pulp/blob/main/pics/Szentirmay.Gyula.jpg)
