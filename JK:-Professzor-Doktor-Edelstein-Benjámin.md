@@ -1,19 +1,19 @@
 → [karakterlap](https://github.com/Milky-Ways-Finest/pulp/blob/main/karakterlapok/karlap.Edelstein.Benjamin.pdf)
 
 ## Külső, életkor
-xx
+48 év
 
 ## Lakhely, életkörülmények
 
-xx
+A Margit hídhoz rendkívül közel, a Pozsonyi út elején egy hatalmas nagypolgári lakásban. A társasház felvonóját ő maga tervezte és építette, mert eredetileg nem volt az épületben.
+Az Edelstein Masinériák és Találmányok Vállalat műhelye a külvárosban található.
 
 ## Ingóságok
-
-xx
+Mindenféle különleges szerkezet és találmány. A gépjárművét maga építette. Egy nyolckerekű fura szerkezet, amiben dízel és elektromotor is található.
 
 ## Ismerősök, ismeretségek
 
-xx
+"Agglegény". A cselédjein kívül vele él Goldfried György is. A 21 éves fiatalember a pártfogoltja, segédje és (nem is annyira) titkon a szeretője. Gyakran jár össze a hozzá hasonló felső-középosztálybeli, nem vallásos, gyakran antiszemita zsidókkal, mint amilyen a Schwartz házaspár, Tivadar és Erzsébet. Illetve más liberálisokkal, homoszexuálisokkal, szabad gondolkodókkal, csodabogarakkal. Rengeteg extravagáns partit tart a lakásán, ahol sok a drog de kevés az erkölcs. Ezekről a partikról ismeri Madame Blavatszkijt is.
 
 ## Intro
 
