@@ -35,4 +35,10 @@ Továbbá egy alkalommal kommunista aktivisták próbálták beszervezni, de nem
 
 Szenvedélyes pilóta, a Weiss Manfréd Művek 1928 májusában bevezetett Heinkel HD 22 kétüléses postarepülőgépét már gyártásba kerülés előtt berepülőpilótaként tesztelte, sőt az egyik első darabot meg is vásárolta. A berepülések során és később, saját gépével is rendszeresen kokót csempészett néha Bécsből kétes erkölcsű hölgyekkel repülőzgetve.
 
+## Családi háttér
+
+Apja földbirtokos, maradi, konzervatív ember, harcolt a Nagy háborúban, Trianon alapjaiban rengette meg, nem tudta még kiheverni. Kiborítja fia kicsapongó élete is.
+
+Anyja sváb származású földműves a nyugati határ mellől, ott találkoztak egy üzleti tárgyalás során és vitte haza id. Körtvélyessy, mint "osztrák nemesasszonyt" - valódi származása titok.
+
 ![](https://github.com/Milky-Ways-Finest/pulp/blob/main/pics/avatar.Kortvelyessy.Kalman.jpg)
