@@ -21,6 +21,10 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 - [Admirál bár](./Admir%C3%A1l-b%C3%A1r)
 - [Jazz és kokain a huszas években](https://primate.hu/2017/12/18/jazz-es-kokain-budapesten-a-huszas-evekben/) (hangulati cikk)
 
+## Kalandok
+
+- [1. fejezet](./1.-Fejezet)
+
 ## Játékos karakterek
 
 Generátor és PC library: [The Dhole's House](https://www.dholeshouse.org/CharacterLibrary/CoC7edInvestigators)
