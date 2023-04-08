@@ -24,6 +24,7 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 ## Kalandok
 
 - [1. fejezet](./1.-Fejezet)
+- [2. fejezet](./2.-Fejezet)
 
 ## Játékos karakterek
 
