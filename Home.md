@@ -10,6 +10,11 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
   - [Anyagi helyzet I](https://github.com/Milky-Ways-Finest/pulp/blob/main/pdf/anyagi_helyzet.pdf) • [Anyagi helyzet II](https://github.com/Milky-Ways-Finest/pulp/blob/main/pdf/anyagi_helyzet.pdf)
 - [Segédlet példák wiki formázáshoz](./Cheatsheet)
 
+## Kalandok, hogyvolt
+
+- [1. fejezet](./1.-Fejezet)
+- [2. fejezet](./2.-Fejezet)
+
 ## Anyagok a kalandhoz
 
 - [Előhang](./El%C5%91hang)
@@ -20,11 +25,6 @@ Nem a gótikus horror verzió, inkább a "pulp Chuthulu" jellegű (ez a Chutulhu
 - [Autózás Magyarországon az 1920-as években](./Autózás-Magyarországon-az-1920-as-években)
 - [Admirál bár](./Admir%C3%A1l-b%C3%A1r)
 - [Jazz és kokain a huszas években](https://primate.hu/2017/12/18/jazz-es-kokain-budapesten-a-huszas-evekben/) (hangulati cikk)
-
-## Kalandok
-
-- [1. fejezet](./1.-Fejezet)
-- [2. fejezet](./2.-Fejezet)
 
 ## Játékos karakterek
 
